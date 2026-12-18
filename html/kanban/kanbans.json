@@ -50,6 +50,23 @@
    "prem_max": 52.0,
    "months_inv": 11.2,
    "note": ""
+  },
+  {
+   "slug": "jinzuo-rongcheng-shengjing",
+   "name": "金座蓉城胜景",
+   "district": "双流东升镇",
+   "file": "html/kanban/jinzuo-rongcheng-shengjing.html",
+   "date": "2026-12-18",
+   "listing_n": 27,
+   "stock": 27,
+   "deals12": 3,
+   "deals_all": 29,
+   "listing_med": 13166,
+   "deal_med": 11185,
+   "prem_min": -12.8,
+   "prem_max": 42.0,
+   "months_inv": 81.0,
+   "note": ""
   }
  ]
 }
