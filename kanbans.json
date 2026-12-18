@@ -16,6 +16,23 @@
    "prem_max": 33.5,
    "months_inv": 15.0,
    "note": ""
+  },
+  {
+   "slug": "dacheng-tianfujingxiu",
+   "name": "大成天府景秀一三期",
+   "district": "双流东升",
+   "file": "html/dacheng-tianfujingxiu.html",
+   "date": "2026-12-18",
+   "listing_n": 20,
+   "stock": 89,
+   "deals12": 15,
+   "deals_all": 28,
+   "listing_med": 9186,
+   "deal_med": 7359,
+   "prem_min": 9.2,
+   "prem_max": 57.8,
+   "months_inv": 66.8,
+   "note": ""
   }
  ]
 }
