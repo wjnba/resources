@@ -1,12 +1,53 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <title>资源</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>小区买房参考看板</title>
+<style>
+  :root{--ink:#1f2328;--muted:#6b7280;--line:#e5e7eb;--blue:#4477AA;--red:#EE6677;--green:#228833}
+  *{box-sizing:border-box}
+  html,body{margin:0;background:#fff;color:var(--ink);font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;line-height:1.6;font-size:14px;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:760px;margin:0 auto;padding:34px 18px 56px}
+  .eyebrow{font-size:12px;letter-spacing:.08em;color:var(--muted);margin-bottom:6px}
+  h1{font-size:24px;font-weight:700;margin:0 0 8px;letter-spacing:-.01em}
+  .lead{margin:0 0 22px;color:#374151;font-size:14px}
+  .card{display:block;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:14px;text-decoration:none;color:var(--ink);background:#fff;transition:box-shadow .15s}
+  .card:hover{box-shadow:0 4px 16px rgba(0,0,0,.06)}
+  .card-head{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+  .card-head b{font-size:17px;font-weight:700}
+  .badge{font-size:11px;font-weight:600;color:#2c5b85;background:#eaf1f8;border-radius:5px;padding:1px 6px}
+  .arrow{margin-left:auto;color:var(--blue);font-size:12.5px;font-weight:600;white-space:nowrap}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px 10px;margin-top:12px}
+  .stat .k{font-size:11px;color:var(--muted);line-height:1.4}
+  .stat .v{font-size:15px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+  .stat .s{font-size:11px;color:var(--muted)}
+  .note{font-size:12px;color:var(--muted);margin:6px 0 0;line-height:1.7}
+  .foot{font-size:12px;color:var(--muted);margin-top:22px;line-height:1.75}
+  @media(max-width:560px){
+    .wrap{padding:24px 14px 40px}
+    h1{font-size:21px}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .card{padding:14px}
+    .arrow{margin-left:0;flex-basis:100%}
+  }
+</style>
 </head>
 <body>
-  <div>
-    资源
-  </div>
+<div class="wrap">
+  <div class="eyebrow">成都二手房 · 小区买房参考 · 数据截至 2026-12-18</div>
+  <h1>小区买房参考看板</h1>
+  <p class="lead">共 1 个小区。点卡片看该小区在售挂牌、近 12 个月成交、修正目标价（出价参考）与逐笔明细。</p>
+  <a class="card" href="html/shidaijincheng.html">
+    <div class="card-head"><b>时代锦城</b><span class="badge">双流城区</span><span class="arrow">打开看板 →</span></div>
+    <div class="stats">
+      <div class="stat"><div class="k">在售</div><div class="v">15 套</div><div class="s">2026-12-18 数据</div></div>
+      <div class="stat"><div class="k">成交</div><div class="v">近 12 月 14 笔</div><div class="s">成交中位 10524 元/㎡</div></div>
+      <div class="stat"><div class="k">挂牌 vs 成交</div><div class="v">+13.8%</div><div class="s">挂牌中位 11975 元/㎡</div></div>
+      <div class="stat"><div class="k">挂牌溢价（修正目标）</div><div class="v">6.3%–33.5%</div><div class="s">去化 ≈15.0 个月</div></div>
+    </div>
+  </a>
+  <p class="foot">各小区看板为单页 HTML：ECharts 走 CDN（staticfile，失败自动切 bootcdn），缩略图内联；需要联网。数据来自链家/贝壳在售与成交列表，样本小，仅供谈价参考，不构成交易建议。</p>
+</div>
 </body>
 </html>
