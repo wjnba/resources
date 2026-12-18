@@ -33,6 +33,23 @@
    "prem_max": 57.8,
    "months_inv": 66.8,
    "note": ""
+  },
+  {
+   "slug": "xiangnanhu",
+   "name": "香楠湖",
+   "district": "双流城区",
+   "file": "html/kanban/xiangnanhu.html",
+   "date": "2026-12-18",
+   "listing_n": 30,
+   "stock": 30,
+   "deals12": 23,
+   "deals_all": 30,
+   "listing_med": 10392,
+   "deal_med": 9277,
+   "prem_min": -8.7,
+   "prem_max": 52.0,
+   "months_inv": 11.2,
+   "note": ""
   }
  ]
 }
