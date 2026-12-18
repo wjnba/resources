@@ -67,6 +67,23 @@
    "prem_max": 42.0,
    "months_inv": 81.0,
    "note": ""
+  },
+  {
+   "slug": "haitangwan",
+   "name": "海棠湾",
+   "district": "双流城区",
+   "file": "html/kanban/haitangwan.html",
+   "date": "2026-12-18",
+   "listing_n": 30,
+   "stock": 30,
+   "deals12": 9,
+   "deals_all": 30,
+   "listing_med": 11356,
+   "deal_med": 10133,
+   "prem_min": -0.5,
+   "prem_max": 43.8,
+   "months_inv": 30.0,
+   "note": ""
   }
  ]
 }
